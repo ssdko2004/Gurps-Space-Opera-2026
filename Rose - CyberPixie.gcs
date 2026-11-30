@@ -1,13 +1,18 @@
 {
+	"file_type": "character",
 	"version": 5,
 	"id": "As49xSi5V5lxtcqzE",
-	"total_points": 264,
+	"total_points": 269,
 	"points_record": [
+		{
+			"when": "2026-11-29T20:00:21-05:00",
+			"points": 5,
+			"reason": "Session Points 11/29/26"
+		},
 		{
 			"when": "2026-10-18T20:25:12-04:00",
 			"points": 5,
 			"reason": "Session 13"
-
 		},
 		{
 			"when": "2026-10-04T20:07:35-04:00",
@@ -395,8 +400,30 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "l2EGHT6I9uJy1WFNN",
 						"state": "Unconscious",
 						"value": "-$fp",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -404,9 +431,31 @@
 						]
 					},
 					{
+						"id": "luzzT0WA4bglb4BbG",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -414,9 +463,31 @@
 						]
 					},
 					{
+						"id": "lGUdGlbBNQK4vUmUz",
 						"state": "Tired",
 						"value": "Math.ceil($fp / 3) - 1",
 						"explanation": "Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -424,10 +495,12 @@
 						]
 					},
 					{
+						"id": "lwWly8dn3hSYPgQXP",
 						"state": "Tiring",
 						"value": "$fp - 1"
 					},
 					{
+						"id": "ltrHRVOXqw4q7VR9J",
 						"state": "Rested",
 						"value": "$fp"
 					}
@@ -443,72 +516,179 @@
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
+						"id": "l85eAfnPKXowaKfEd",
 						"state": "Dead",
 						"value": "Math.round(-$hp * 5)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "l9kqYLhKD747DpKfJ",
 						"state": "Dying #4",
 						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "ldChrFFZw8teR2m9l",
 						"state": "Dying #3",
 						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lYf5KEs5opRYo8wj4",
 						"state": "Dying #2",
 						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lxpy80ZycKJZG_5Oo",
 						"state": "Dying #1",
 						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lQI2T9jkNeCCAWbqa",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lD3UhXa3SBivvPdMB",
 						"state": "Reeling",
 						"value": "Math.ceil($hp / 3) - 1",
 						"explanation": "Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "ligg2lFjg2k2MklRa",
 						"state": "Wounded",
 						"value": "$hp - 1"
 					},
 					{
+						"id": "lS617OSRpsnP-ZZfN",
 						"state": "Healthy",
 						"value": "$hp"
 					}
@@ -718,6 +898,7 @@
 			"adj": 3,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 30
 			}
 		},
@@ -726,6 +907,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 0
 			}
 		},
@@ -734,6 +916,7 @@
 			"adj": 2,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 20
 			}
 		},
@@ -742,6 +925,7 @@
 			"adj": 1,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 10
 			}
 		},
@@ -750,6 +934,7 @@
 			"adj": 1,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 5
 			}
 		},
@@ -758,6 +943,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 0
 			}
 		},
@@ -766,6 +952,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 10,
+				"current": 10,
 				"points": 0
 			}
 		},
@@ -774,6 +961,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 10,
+				"current": 10,
 				"points": 0
 			}
 		},
@@ -782,6 +970,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 10,
+				"current": 10,
 				"points": 0
 			}
 		},
@@ -790,6 +979,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 10,
+				"current": 10,
 				"points": 0
 			}
 		},
@@ -798,6 +988,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 10,
+				"current": 10,
 				"points": 0
 			}
 		},
@@ -806,6 +997,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 6,
+				"current": 6,
 				"points": 0
 			}
 		},
@@ -814,6 +1006,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 6,
+				"current": 6,
 				"points": 0
 			}
 		},
@@ -1361,6 +1554,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 60,
+						"level": 3,
 						"current_level": 3
 					}
 				},
@@ -1401,6 +1595,7 @@
 					"levels": 6,
 					"calc": {
 						"points": 0,
+						"level": 6,
 						"current_level": 6
 					}
 				}
@@ -1451,6 +1646,7 @@
 			"calc": {
 				"points": 17,
 				"resolved_notes": "37.4 lb",
+				"level": 11,
 				"current_level": 11
 			}
 		},
@@ -2082,6 +2278,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2099,6 +2296,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -2216,6 +2414,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2467,13 +2666,12 @@
 					"id": "mrtRFUBYvdh12woNj",
 					"name": "Quick",
 					"reference": "B57",
-					"cost_adj": "25",
-					"disabled": true
+					"cost_adj": "25"
 				}
 			],
 			"base_points": 25,
 			"calc": {
-				"points": 25
+				"points": 50
 			}
 		}
 	],
@@ -4409,7 +4607,7 @@
 			"tags": [
 				"Money"
 			],
-			"base_value": "10503461",
+			"base_value": "10503161",
 			"modifiers": [
 				{
 					"id": "FNIv3re06FKH12w9N",
@@ -4584,8 +4782,8 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
-				"value": 10503461,
-				"extended_value": 10503461,
+				"value": 10503161,
+				"extended_value": 10503161,
 				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
@@ -5355,6 +5553,29 @@
 	],
 	"other_equipment": [
 		{
+			"id": "elpwPFlNerOl53L8R",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Ultra Tech/Ultra Tech Equipment.eqp",
+				"id": "ewzVHsCrV9uvqcvIX"
+			},
+			"description": "Night Vision Contacts",
+			"reference": "UT60",
+			"local_notes": "Night Vision 7. 1x magnification.",
+			"tech_level": "9",
+			"tags": [
+				"Sensors and Scientific Equipment"
+			],
+			"base_value": "200",
+			"quantity": 1,
+			"calc": {
+				"value": 200,
+				"extended_value": 200,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
 			"id": "e6grROjGdg2pK6rkF",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -5488,7 +5709,7 @@
 		}
 	],
 	"created_date": "2026-03-25T10:24:58-04:00",
-	"modified_date": "2026-10-18T20:25:23-04:00",
+	"modified_date": "2026-11-29T20:01:20-05:00",
 	"calc": {
 		"swing": "2d-1",
 		"thrust": "1d",
